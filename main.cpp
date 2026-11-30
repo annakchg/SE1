@@ -1,4 +1,5 @@
 // This program is just an example one under VCS.
+// Author: Anna Kichigina, П-162, 2026
 #include <iostream>
 using namespace std;
 
